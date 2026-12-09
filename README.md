@@ -23,3 +23,18 @@
 <p align="center">
   <img src="System/qadeer.svg" alt="QADEER AI animated title" width="720" />
 </p>
+
+
+---
+
+## Team Qadeer — Official Links
+
+![Qadeer XTech — Team Qadeer](team-qadeer-poster.jpg)
+
+- **Bot:** https://qadeer.devs.li
+- **API Site:** https://qadeer-ai-api.vercel.app
+- **GitHub:** https://github.com/Qadeer-Xtech
+- **npm:** https://www.npmjs.com/~qadeer-xtech
+- **WhatsApp Channel:** https://whatsapp.com/channel/0029VbDfVXuICVfeayL52K2S
+
+**QADEER AI MINI** WhatsApp bot by **Qadeer XTech** (Team Qadeer) — also known as Qadeer MD, Qadeer AI and Qadeer Bot, by Qadeer Khan.
