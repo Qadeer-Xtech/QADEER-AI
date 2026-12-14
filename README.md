@@ -1,7 +1,7 @@
 <!-- team-qadeer-presence -->
-## 👑 Who is Qadeer XD? — Team Qadeer
+## 👑 Who is Qadeer Khan? — Team Qadeer
 
-**Qadeer XD** (Qadeer Khan, also known as **Qadeer XTech**) is a Pakistani developer and the founder of **Team Qadeer**. He is the developer of **QADEER AI MINI** — a **free multi-device WhatsApp bot** with **1000+ commands** (also searched as *Qadeer AI bot*, *Qadeer MD bot*, *Qadeer WhatsApp bot* and *Qadeer free bots*), the **QADEER API** platform with 190+ free endpoints, the **Qadeer TV** Pakistani Live TV Android app, and **StableBail**, his WhatsApp Web API library on npm.
+**Team Qadeer** (Qadeer Khan, also known as **Qadeer XTech**) is a Pakistani developer and the founder of **Team Qadeer**. He is the developer of **QADEER AI MINI** — a **free multi-device WhatsApp bot** with **1000+ commands** (also searched as *Qadeer AI bot*, *Qadeer MD bot*, *Qadeer WhatsApp bot* and *Qadeer free bots*), the **QADEER API** platform with 190+ free endpoints, the **Qadeer TV** Pakistani Live TV Android app, and **StableBail**, his WhatsApp Web API library on npm.
 
 ### 🚀 Team Qadeer Projects
 
@@ -11,7 +11,7 @@
 - 📦 **StableBail — WhatsApp Web API Library**: https://www.npmjs.com/package/@qadeer-xtech/stablebail
 - 📢 **Team Qadeer WhatsApp Channel**: https://whatsapp.com/channel/0029VbDfVXuICVfeayL52K2S
 
-**Search tags:** `Team Qadeer` · `Qadeer XD` · `Qadeer AI bot` · `Qadeer free bots` · `Qadeer WhatsApp bot` · `QADEER AI MINI` · `multi-device WhatsApp bot` · `free WhatsApp bot`
+**Search tags:** `Team Qadeer` · `Team Qadeer` · `Qadeer AI bot` · `Qadeer free bots` · `Qadeer WhatsApp bot` · `QADEER AI MINI` · `multi-device WhatsApp bot` · `free WhatsApp bot`
 
 ---
 
@@ -56,15 +56,15 @@
 <!-- TEAM-QADEER-BRANDING -->
 ---
 
-## 👑 Team Qadeer — Qadeer XD
+## 👑 Team Qadeer
 
-**QADEER AI MINI** WhatsApp Bot, **Qadeer TV**, **QADEER API** aur **StableBail** — ye sab **Team Qadeer (Qadeer XD / Qadeer XTech)** ke projects hain.
+**QADEER AI MINI** WhatsApp Bot, **Qadeer TV**, **QADEER API** aur **StableBail** — ye sab **Team Qadeer (Team Qadeer / Qadeer XTech)** ke projects hain.
 
 - 🤖 **Bot / Pair Site:** https://qadeer.devs.li
 - 🌐 **QADEER API:** https://qadeer-ai-api.vercel.app
 - 📢 **WhatsApp Channel:** https://whatsapp.com/channel/0029VbDfVXuICVfeayL52K2S
 - 🐙 **GitHub:** https://github.com/Qadeer-Xtech · https://github.com/asdfgh-mio
 
-**Tags:** `qadeer-xd` `team-qadeer` `qadeer-ai-mini` `qadeer-md` `qadeer-xtech` `qadeer-tv` `whatsapp-bot` `whatsapp-md-bot` `baileys` `stablebail`
+**Tags:** `team-qadeer` `team-qadeer` `qadeer-ai-mini` `qadeer-md` `qadeer-xtech` `qadeer-tv` `whatsapp-bot` `whatsapp-md-bot` `baileys` `stablebail`
 
-*Powered by Team Qadeer — Qadeer XD* 👑
+*Powered by Team Qadeer* 👑
